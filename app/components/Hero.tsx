@@ -15,8 +15,8 @@ export default function Hero({ onNavigate }: { onNavigate: (id: string) => void 
           experiences.
         </p>
         <div className="hero-actions">
-          <button type="button" className="button button--solid" onClick={() => onNavigate('work')}>
-            Explore selected work <span>↘</span>
+          <button type="button" className="button button--solid" onClick={() => onNavigate('skills')}>
+            See the skills <span>↘</span>
           </button>
           <button type="button" className="text-link" onClick={() => onNavigate('contact')}>
             Start a conversation <span>↗</span>

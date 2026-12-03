@@ -19,7 +19,6 @@ export default function Topbar({ isMenuOpen, onToggleMenu, onOpenPalette, onNavi
       <nav className={`nav-links ${isMenuOpen ? 'nav-links--open' : ''}`} aria-label="Main navigation">
         <button type="button" onClick={() => onNavigate('about')}>About</button>
         <button type="button" onClick={() => onNavigate('skills')}>Skills</button>
-        <button type="button" onClick={() => onNavigate('work')}>Work</button>
         <button type="button" onClick={() => onNavigate('contact')}>Contact</button>
       </nav>
       <div className="topbar-actions">

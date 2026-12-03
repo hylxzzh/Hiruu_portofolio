@@ -7,10 +7,8 @@ const items = [
   { id: 'about', num: '02', label: 'About' },
   { id: 'skills', num: '03', label: 'Skills' },
   { id: 'experience', num: '04', label: 'Experience' },
-  { id: 'work', num: '05', label: 'Selected work' },
-  { id: 'gallery', num: '06', label: 'Gallery' },
-  { id: 'testimonial', num: '07', label: 'Testimonials' },
-  { id: 'contact', num: '08', label: 'Contact' },
+  { id: 'gallery', num: '05', label: 'Gallery' },
+  { id: 'contact', num: '06', label: 'Contact' },
 ];
 
 type CommandPaletteProps = {
